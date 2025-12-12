@@ -1,6 +1,6 @@
 {
   "name": "pearpass-lib-native-messaging-bridge",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "description": "Native messaging bridge for PearPass browser extension",
   "main": "index.js",
   "type": "module",
